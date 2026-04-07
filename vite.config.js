@@ -4,7 +4,7 @@ import path from 'path'
 
 // Set BASE to '/' if deploying to a custom domain (e.g. vectaconsultoria.com.br)
 // Set BASE to '/REPO_NAME/' if deploying to username.github.io/REPO_NAME
-const BASE = '/'
+const BASE = '/vecta-site/'
 
 export default defineConfig({
   base: BASE,
